@@ -1,56 +1,56 @@
 {
   "totals": {
-    "replays": 16911,
+    "replays": 16925,
     "characters": 43,
     "players": 2754,
     "byPatch": {
       "S1": 6359,
       "S2": 6058,
-      "S3": 4494
+      "S3": 4508
     }
   },
   "characterUsage": {
-    "alisa": 606,
+    "alisa": 608,
     "anna": 734,
-    "armor_king": 750,
+    "armor_king": 751,
     "asuka": 482,
     "azucena": 559,
     "bob": 216,
-    "bryan": 2480,
+    "bryan": 2483,
     "claudio": 662,
     "clive": 1003,
-    "devil_jin": 1069,
+    "devil_jin": 1070,
     "dragunov": 1945,
     "eddy": 337,
     "fahkumram": 569,
     "feng": 1120,
-    "heihachi": 1098,
-    "hwoarang": 1261,
+    "heihachi": 1099,
+    "hwoarang": 1263,
     "jack8": 650,
     "jin": 868,
-    "jun": 708,
-    "kazuya": 2087,
+    "jun": 709,
+    "kazuya": 2090,
     "king": 661,
-    "kuma": 230,
-    "kunimitsu": 499,
+    "kuma": 231,
+    "kunimitsu": 502,
     "lars": 518,
     "law": 786,
-    "lee": 693,
+    "lee": 694,
     "leo": 287,
     "leroy": 440,
     "lidia": 592,
-    "lili": 1903,
+    "lili": 1905,
     "miary_zo": 349,
-    "nina": 1006,
+    "nina": 1007,
     "panda": 96,
     "paul": 689,
-    "raven": 561,
+    "raven": 562,
     "reina": 738,
-    "roger_jr": 154,
-    "shaheen": 671,
+    "roger_jr": 156,
+    "shaheen": 673,
     "steve": 1146,
     "victor": 427,
-    "xiaoyu": 1057,
+    "xiaoyu": 1058,
     "yoshimitsu": 592,
     "zafina": 547
   },
@@ -136,47 +136,47 @@
       "zafina": 227
     },
     "S3": {
-      "alisa": 188,
+      "alisa": 190,
       "anna": 173,
-      "armor_king": 386,
+      "armor_king": 387,
       "asuka": 109,
       "azucena": 121,
       "bob": 216,
-      "bryan": 610,
+      "bryan": 613,
       "claudio": 115,
       "clive": 140,
-      "devil_jin": 155,
+      "devil_jin": 156,
       "dragunov": 460,
       "eddy": 40,
       "fahkumram": 209,
       "feng": 239,
-      "heihachi": 205,
-      "hwoarang": 303,
+      "heihachi": 206,
+      "hwoarang": 305,
       "jack8": 196,
       "jin": 154,
-      "jun": 153,
-      "kazuya": 490,
+      "jun": 154,
+      "kazuya": 493,
       "king": 80,
-      "kuma": 38,
-      "kunimitsu": 499,
+      "kuma": 39,
+      "kunimitsu": 502,
       "lars": 94,
       "law": 151,
-      "lee": 189,
+      "lee": 190,
       "leo": 57,
       "leroy": 111,
       "lidia": 137,
-      "lili": 892,
+      "lili": 894,
       "miary_zo": 116,
-      "nina": 351,
+      "nina": 352,
       "panda": 8,
       "paul": 140,
-      "raven": 125,
+      "raven": 126,
       "reina": 212,
-      "roger_jr": 154,
-      "shaheen": 125,
+      "roger_jr": 156,
+      "shaheen": 127,
       "steve": 192,
       "victor": 85,
-      "xiaoyu": 332,
+      "xiaoyu": 333,
       "yoshimitsu": 97,
       "zafina": 148
     }
@@ -1714,7 +1714,7 @@
       "kunimitsu": 43,
       "miary_zo": 11,
       "roger_jr": 5,
-      "shaheen": 27
+      "shaheen": 28
     },
     "crescent-fgc": {
       "lars": 1
@@ -2094,7 +2094,7 @@
       "nina": 1
     },
     "dewglider": {
-      "lili": 361
+      "lili": 362
     },
     "dexter": {
       "hwoarang": 1
@@ -2225,7 +2225,7 @@
       "heihachi": 1
     },
     "doma": {
-      "armor_king": 135,
+      "armor_king": 136,
       "bob": 4,
       "bryan": 3,
       "claudio": 1,
@@ -2236,7 +2236,7 @@
       "jin": 10,
       "kazuya": 5,
       "king": 3,
-      "kunimitsu": 39,
+      "kunimitsu": 40,
       "leroy": 1,
       "lidia": 1,
       "miary_zo": 2,
@@ -2497,13 +2497,13 @@
       "fahkumram": 5,
       "feng": 2,
       "heihachi": 2,
-      "hwoarang": 421,
+      "hwoarang": 423,
       "kunimitsu": 2,
       "law": 9,
       "miary_zo": 1,
       "nina": 1,
       "panda": 1,
-      "shaheen": 68,
+      "shaheen": 69,
       "victor": 14,
       "yoshimitsu": 4
     },
@@ -3856,7 +3856,7 @@
     },
     "ikari": {
       "heihachi": 7,
-      "kazuya": 284
+      "kazuya": 287
     },
     "ikari-mishima": {
       "heihachi": 1,
@@ -4194,7 +4194,8 @@
       "fahkumram": 2,
       "feng": 6,
       "jack8": 44,
-      "paul": 2
+      "paul": 2,
+      "roger_jr": 1
     },
     "johan": {
       "hwoarang": 3
@@ -4496,7 +4497,7 @@
       "reina": 1
     },
     "katsuo": {
-      "kunimitsu": 2
+      "kunimitsu": 3
     },
     "katsuoya": {
       "jin": 4
@@ -4573,7 +4574,7 @@
       "kazuya": 1055,
       "kunimitsu": 1,
       "reina": 89,
-      "roger_jr": 14
+      "roger_jr": 15
     },
     "keitw": {
       "zafina": 1
@@ -4701,7 +4702,7 @@
     "kirakira": {
       "alisa": 19,
       "anna": 2,
-      "jun": 151,
+      "jun": 152,
       "kazuya": 1,
       "kunimitsu": 16,
       "lidia": 1,
@@ -4750,7 +4751,7 @@
       "feng": 182,
       "heihachi": 5,
       "kazuya": 4,
-      "kunimitsu": 28,
+      "kunimitsu": 29,
       "lars": 1,
       "law": 2,
       "leo": 2,
@@ -5297,7 +5298,7 @@
     "lowhigh": {
       "armor_king": 4,
       "azucena": 2,
-      "bryan": 630,
+      "bryan": 633,
       "devil_jin": 18,
       "dragunov": 199,
       "fahkumram": 1,
@@ -5838,7 +5839,7 @@
       "yoshimitsu": 2
     },
     "mn": {
-      "heihachi": 2,
+      "heihachi": 3,
       "kazuya": 3
     },
     "mob": {
@@ -5896,7 +5897,7 @@
     "mongkol": {
       "claudio": 1,
       "heihachi": 2,
-      "lee": 93
+      "lee": 94
     },
     "monja": {
       "alisa": 2
@@ -6025,7 +6026,7 @@
       "dragunov": 2
     },
     "mulgold": {
-      "alisa": 108,
+      "alisa": 109,
       "anna": 29,
       "armor_king": 10,
       "asuka": 11,
@@ -7464,7 +7465,7 @@
       "hwoarang": 129,
       "kazuya": 2,
       "kunimitsu": 1,
-      "raven": 29,
+      "raven": 30,
       "reina": 8,
       "shaheen": 1
     },
@@ -7822,7 +7823,7 @@
       "kunimitsu": 1
     },
     "save-up": {
-      "devil_jin": 1,
+      "devil_jin": 2,
       "heihachi": 1
     },
     "say10": {
@@ -8097,7 +8098,7 @@
     },
     "shine": {
       "anna": 1,
-      "lili": 392
+      "lili": 393
     },
     "shinigami-panda": {
       "lee": 1
@@ -8579,7 +8580,7 @@
       "hwoarang": 1
     },
     "superbrine": {
-      "alisa": 15
+      "alisa": 16
     },
     "superbrinetk": {
       "alisa": 2
@@ -8591,7 +8592,7 @@
       "devil_jin": 2
     },
     "surelynotchris": {
-      "nina": 7
+      "nina": 8
     },
     "surge": {
       "lili": 17
@@ -8866,7 +8867,7 @@
     },
     "the-quickster": {
       "anna": 5,
-      "kuma": 4,
+      "kuma": 5,
       "panda": 1
     },
     "the4philzz": {
@@ -9621,7 +9622,8 @@
       "lili": 1
     },
     "xtramint": {
-      "lili": 5
+      "lili": 5,
+      "xiaoyu": 1
     },
     "xvuse": {
       "king": 1
