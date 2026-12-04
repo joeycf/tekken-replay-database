@@ -1,9 +1,9 @@
 {
   "game": "tekken8",
   "name": "Tekken 8",
-  "replays": 17001,
+  "replays": 17029,
   "players": 2758,
   "characters": 43,
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "engine": "v0.19.0"
 }

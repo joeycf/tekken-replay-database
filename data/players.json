@@ -6100,10 +6100,6 @@
     "handle": "KingReyX"
   },
   {
-    "id": "kingsman",
-    "handle": "Kingsman"
-  },
-  {
     "id": "kinpo",
     "handle": "Kinpo"
   },
@@ -10295,6 +10291,10 @@
     "handle": "Sandor"
   },
   {
+    "id": "sandy-cheeks",
+    "handle": "Sandy Cheeks"
+  },
+  {
     "id": "sanha",
     "handle": "Sanha"
   },
@@ -11940,7 +11940,7 @@
   },
   {
     "id": "tk-haider-ali",
-    "handle": "Tk Haider Ali"
+    "handle": "TK Haider Ali"
   },
   {
     "id": "tk-master",

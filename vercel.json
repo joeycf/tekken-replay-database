@@ -94,6 +94,11 @@
       "permanent": true
     },
     {
+      "source": "/tekken/players/d-w",
+      "destination": "/tekken/players/dw",
+      "permanent": true
+    },
+    {
       "source": "/tekken/players/daddy-king",
       "destination": "/tekken/players/daddyking",
       "permanent": true
