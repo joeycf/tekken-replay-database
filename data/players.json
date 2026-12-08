@@ -5066,6 +5066,10 @@
     "handle": "Jang"
   },
   {
+    "id": "jatb",
+    "handle": "jATB"
+  },
+  {
     "id": "javascript",
     "handle": "JavaScript"
   },
@@ -9810,6 +9814,10 @@
   {
     "id": "real-zero",
     "handle": "Real Zero"
+  },
+  {
+    "id": "reaper",
+    "handle": "Reaper"
   },
   {
     "id": "reborn",
