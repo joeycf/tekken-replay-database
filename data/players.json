@@ -1154,7 +1154,7 @@
   },
   {
     "id": "bitters",
-    "handle": "BitterS"
+    "handle": "Bitters"
   },
   {
     "id": "bjs",
@@ -3034,6 +3034,10 @@
   {
     "id": "eltondox",
     "handle": "ElTondox"
+  },
+  {
+    "id": "elza-walker",
+    "handle": "Elza Walker"
   },
   {
     "id": "email",
