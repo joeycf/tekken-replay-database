@@ -1154,7 +1154,7 @@
   },
   {
     "id": "bitters",
-    "handle": "Bitters"
+    "handle": "BitterS"
   },
   {
     "id": "bjs",
@@ -3050,6 +3050,10 @@
   {
     "id": "emperor-swe",
     "handle": "Emperor Swe"
+  },
+  {
+    "id": "empress",
+    "handle": "Empress"
   },
   {
     "id": "endlessaffect",
