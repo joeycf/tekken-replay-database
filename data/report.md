@@ -1,12 +1,12 @@
 # Tekken pipeline report
 
-**17267 matches** parsed from 27367 uploads across 5 channels, plus 317 from 1 index · 2769 players · ranked sides 16203/34534 (46.9%)
+**17275 matches** parsed from 27381 uploads across 5 channels, plus 317 from 1 index · 2769 players · ranked sides 16211/34550 (46.9%)
 
 | channel | source | uploads | parsed | coverage |
 | --- | --- | ---: | ---: | ---: |
-| highLevel | highLevel | 5094 | 5061 | 99.4% |
-| telly | telly | 13402 | 8465 | 63.2% |
-| ranked | ranked | 3111 | 3088 | 99.3% |
+| highLevel | highLevel | 5097 | 5064 | 99.4% |
+| telly | telly | 13409 | 8466 | 63.1% |
+| ranked | ranked | 3115 | 3092 | 99.3% |
 | bneEsports | tournament | 2915 | 273 | 9.4% |
 | evoEvents | tournament | 2845 | 63 | 2.2% |
 | replayTheater _(carried)_ | tournament | — | 317 | — |
@@ -27,17 +27,17 @@ _was carried unchanged and this pull's intake counts were not measured._
 _The cursor still advanced: a quiet day is the ordinary case here, not a_
 _failed one — the catalogue's tagged Tekken rows stop at 2025-03-16._
 
-Seasons: S1 6359 · S2 6056 · S3 4852
+Seasons: S1 6359 · S2 6056 · S3 4860
 
-Patches: 1.01 578 · 1.02 560 · 1.03 470 · 1.04 676 · 1.05 588 · 1.06 658 · 1.07 354 · 1.08 453 · 1.09 709 · 1.10 385 · 1.11 440 · 1.12 245 · 1.13 243 · 2.00 876 · 2.01 479 · 2.02 682 · 2.03 515 · 2.04 467 · 2.05 736 · 2.06 864 · 2.08 1436 · 3.00 1286 · 3.01 1492 · 3.02 1430 · 3.03 635 · unknown 10 (unknown = season contradicts the date: label-grace/override)
+Patches: 1.01 578 · 1.02 560 · 1.03 470 · 1.04 676 · 1.05 588 · 1.06 658 · 1.07 354 · 1.08 453 · 1.09 709 · 1.10 385 · 1.11 440 · 1.12 245 · 1.13 243 · 2.00 876 · 2.01 479 · 2.02 682 · 2.03 515 · 2.04 467 · 2.05 736 · 2.06 864 · 2.08 1436 · 3.00 1286 · 3.01 1492 · 3.02 1430 · 3.03 643 · unknown 10 (unknown = season contradicts the date: label-grace/override)
 
-Misses by reason: pre-launch 4456 · not-tekken8 2701 · short-duration 1684 · shorts 1135 · no-vs-title 264 · char-unresolved 166 · bad-handle 3 · live-or-upcoming 2
+Misses by reason: pre-launch 4456 · not-tekken8 2701 · short-duration 1684 · shorts 1135 · no-vs-title 270 · char-unresolved 166 · bad-handle 3 · live-or-upcoming 2
 
 Season-label conflicts (channel label ≠ date-derived season, outside the ±14d boundary grace; date wins): 147
 
 Pending review: 6 (data/review-queue.json)
 
-Player identity: 118 identity(s) resolved from more than one spelling
+Player identity: 119 identity(s) resolved from more than one spelling
 
 Retired ids are 301-redirected from vercel.json — run `npm run data:redirects`
 after changing scripts/players.ts, or the old URLs 404.
@@ -82,7 +82,7 @@ after changing scripts/players.ts, or the old URLs 404.
 - `hk-47-tk` ← `hk47tk`
 - `how-foolish` ← `howfoolish`
 - `imyourfather` ← `i-m-your-father` · `im-your-father`
-- …and 78 more
+- …and 79 more
 
 ## Tournament placements — Liquipedia Tier 1–2, CC BY-SA 3.0
 
@@ -188,4 +188,4 @@ guessing this module refuses.
 - `4Pf63UozmxA` [highLevel] no-vs-title: T8 🔥 Kkokkoma (Dragunov) 🔥 Tekken 8
 - `RUDWRC5M738` [highLevel] no-vs-title: T8 🔥 Shadow 20z (Zafina) 🔥 Tekken 8
 
-_Generated 2026-12-18T13:27:25.366Z_
+_Generated 2026-12-19T12:49:52.336Z_
