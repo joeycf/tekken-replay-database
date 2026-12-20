@@ -2536,7 +2536,7 @@
   },
   {
     "id": "divine",
-    "handle": "DIVINE"
+    "handle": "Divine"
   },
   {
     "id": "divine-clarity",
@@ -9084,6 +9084,10 @@
     "handle": "Pekos"
   },
   {
+    "id": "pengu",
+    "handle": "Pengu"
+  },
+  {
     "id": "pepita",
     "handle": "Pepita"
   },
@@ -9834,6 +9838,10 @@
   {
     "id": "real-zero",
     "handle": "Real Zero"
+  },
+  {
+    "id": "realk",
+    "handle": "Realk"
   },
   {
     "id": "reaper",
@@ -11501,6 +11509,10 @@
     }
   },
   {
+    "id": "taiki",
+    "handle": "Taiki"
+  },
+  {
     "id": "tails",
     "handle": "Tails"
   },
@@ -12953,6 +12965,10 @@
   {
     "id": "yamazaki",
     "handle": "YAMAZAKI"
+  },
+  {
+    "id": "yamii",
+    "handle": "Yamii"
   },
   {
     "id": "yamun",
