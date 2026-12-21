@@ -544,6 +544,11 @@
       "permanent": true
     },
     {
+      "source": "/tekken/players/sswaek-sseu",
+      "destination": "/tekken/players/sswaeksseu",
+      "permanent": true
+    },
+    {
       "source": "/tekken/players/star-breaker",
       "destination": "/tekken/players/starbreaker",
       "permanent": true
