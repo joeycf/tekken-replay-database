@@ -1761,6 +1761,10 @@
     }
   },
   {
+    "id": "chicken-bbq",
+    "handle": "Chicken BBQ"
+  },
+  {
     "id": "chicken-killer",
     "handle": "CHICKEN KILLER"
   },
@@ -6315,6 +6319,10 @@
     "handle": "Koenji"
   },
   {
+    "id": "koiwa",
+    "handle": "Koiwa"
+  },
+  {
     "id": "koji",
     "handle": "Koji"
   },
@@ -6780,7 +6788,7 @@
   },
   {
     "id": "liliyoon",
-    "handle": "LiliYoon"
+    "handle": "Liliyoon"
   },
   {
     "id": "lilypichu",
@@ -9683,6 +9691,10 @@
     "handle": "RainBet"
   },
   {
+    "id": "raiyeern",
+    "handle": "Raiyeern"
+  },
+  {
     "id": "rajaendar",
     "handle": "RajaEndar"
   },
@@ -11178,6 +11190,10 @@
   {
     "id": "sou212",
     "handle": "Sou212"
+  },
+  {
+    "id": "souichi",
+    "handle": "Souichi"
   },
   {
     "id": "soul-breaker",
@@ -13161,6 +13177,10 @@
   {
     "id": "yung-p",
     "handle": "Yung_P"
+  },
+  {
+    "id": "yurii",
+    "handle": "Yurii"
   },
   {
     "id": "yuriwo",
