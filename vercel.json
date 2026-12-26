@@ -289,13 +289,13 @@
       "permanent": true
     },
     {
-      "source": "/tekken/players/king-raze",
-      "destination": "/tekken/players/kingraze",
+      "source": "/tekken/players/kingjae",
+      "destination": "/tekken/players/king-jae",
       "permanent": true
     },
     {
-      "source": "/tekken/players/kingjae",
-      "destination": "/tekken/players/king-jae",
+      "source": "/tekken/players/kingraze",
+      "destination": "/tekken/players/king-raze",
       "permanent": true
     },
     {

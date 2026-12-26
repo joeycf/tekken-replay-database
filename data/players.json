@@ -1565,6 +1565,10 @@
     "handle": "Captain Tyna"
   },
   {
+    "id": "capture",
+    "handle": "Capture"
+  },
+  {
     "id": "cardinal",
     "handle": "Cardinal"
   },
@@ -2659,6 +2663,10 @@
   {
     "id": "donte",
     "handle": "Donte"
+  },
+  {
+    "id": "donthaconqueror",
+    "handle": "DONthaCONQUEROR"
   },
   {
     "id": "donut",
@@ -6093,6 +6101,10 @@
     "handle": "King Jae"
   },
   {
+    "id": "king-raze",
+    "handle": "King Raze"
+  },
+  {
     "id": "king-rey-jr",
     "handle": "King Rey Jr",
     "featured": true,
@@ -6122,10 +6134,6 @@
   {
     "id": "kingbully",
     "handle": "KingBully"
-  },
-  {
-    "id": "kingraze",
-    "handle": "KingRaze"
   },
   {
     "id": "kingreyx",
