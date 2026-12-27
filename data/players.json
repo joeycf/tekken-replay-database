@@ -2044,6 +2044,10 @@
     "handle": "CrisisEdge"
   },
   {
+    "id": "crispy-cloe",
+    "handle": "Crispy Cloe"
+  },
+  {
     "id": "crossfire",
     "handle": "Crossfire"
   },
@@ -2054,6 +2058,10 @@
   {
     "id": "ctbxn",
     "handle": "CTBXN"
+  },
+  {
+    "id": "ctrus",
+    "handle": "Ctrus"
   },
   {
     "id": "cuarta-espada",
@@ -4120,6 +4128,10 @@
     "handle": "Granblue Player"
   },
   {
+    "id": "grand-regent",
+    "handle": "Grand Regent"
+  },
+  {
     "id": "gray",
     "handle": "Gray"
   },
@@ -4328,6 +4340,10 @@
   {
     "id": "hanni",
     "handle": "Hanni"
+  },
+  {
+    "id": "hannipham",
+    "handle": "Hannipham"
   },
   {
     "id": "hao",
