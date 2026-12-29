@@ -2578,6 +2578,10 @@
     }
   },
   {
+    "id": "djeu",
+    "handle": "Djeu"
+  },
+  {
     "id": "dndb",
     "handle": "Dndb"
   },
@@ -8260,6 +8264,10 @@
     "handle": "Neia"
   },
   {
+    "id": "nejimaki",
+    "handle": "NEJIMAKI"
+  },
+  {
     "id": "neo",
     "handle": "Neo"
   },
@@ -13193,6 +13201,10 @@
   {
     "id": "yukimura",
     "handle": "Yukimura"
+  },
+  {
+    "id": "yumi",
+    "handle": "Yumi"
   },
   {
     "id": "yumino-aika",
